@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="cc003b58-66c2-4da8-bc42-58134c677e97">
+  <name>СС_Доработки</name>
+  <synonym>
+    <key>ru</key>
+    <value>СС:Доработки</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <content>Document.ЗаказПокупателя</content>
+</mdclass:Subsystem>
