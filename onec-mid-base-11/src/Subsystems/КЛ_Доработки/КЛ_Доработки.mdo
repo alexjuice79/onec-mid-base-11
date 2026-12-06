@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e159ac2b-1a99-47cc-835b-4021bea23c8f">
+  <name>КЛ_Доработки</name>
+  <synonym>
+    <key>ru</key>
+    <value>КЛ:Доработки</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <content>Catalog.КЛ_КонтактныеЛица</content>
+  <content>Catalog.КЛ_Должности</content>
+  <content>Catalog.Контрагенты</content>
+  <content>Document.ЗаказПокупателя</content>
+  <content>Document.ОплатаОтПокупателя</content>
+  <content>Document.ОплатаПоставщику</content>
+  <content>Document.ПоступлениеТоваровУслуг</content>
+  <content>Document.РеализацияТоваровУслуг</content>
+</mdclass:Subsystem>
